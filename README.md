@@ -5,6 +5,7 @@
   <img src="https://img.shields.io/badge/iOS-27.2.1-111111?logo=apple&logoColor=white" alt="iOS 27.2.1">
   <a href="https://apps.apple.com/app/actions/id1586435171"><img src="https://img.shields.io/badge/Actions-4.2.0-5856D6?logo=appstore&logoColor=white" alt="Actions 4.2.0"></a>
   <img src="https://img.shields.io/badge/Export-JSON-2EA44F" alt="JSON export">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-00897B" alt="MIT License"></a>
 </p>
 
 <p align="center"><b>English</b> · <a href="README.ru.md">Русский</a></p>
@@ -31,3 +32,7 @@ The iCloud link distributes the shortcut, not your personal Health export. The J
 - [Apple Shortcuts User Guide](https://support.apple.com/guide/shortcuts/welcome/ios)
 
 Install the shortcut from iCloud or download the `.shortcut` file.
+
+## License
+
+The shortcut and documentation are available under the [MIT License](LICENSE). Apple apps and Actions are not included and are subject to their own terms.

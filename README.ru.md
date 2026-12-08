@@ -5,6 +5,7 @@
   <img src="https://img.shields.io/badge/iOS-27.2.1-111111?logo=apple&logoColor=white" alt="iOS 27.2.1">
   <a href="https://apps.apple.com/app/actions/id1586435171"><img src="https://img.shields.io/badge/Actions-4.2.0-5856D6?logo=appstore&logoColor=white" alt="Actions 4.2.0"></a>
   <img src="https://img.shields.io/badge/Export-JSON-2EA44F" alt="JSON export">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-00897B" alt="MIT License"></a>
 </p>
 
 <p align="center"><a href="README.md">English</a> · <b>Русский</b></p>
@@ -31,3 +32,7 @@
 - [Руководство Apple по приложению «Команды»](https://support.apple.com/ru-ru/guide/shortcuts/welcome/ios)
 
 Команду можно установить по ссылке iCloud или скачать как файл `.shortcut`.
+
+## Лицензия
+
+Команда и документация распространяются по [лицензии MIT](LICENSE). Приложения Apple и Actions не входят в этот репозиторий и распространяются на своих условиях.
